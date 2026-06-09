@@ -1,0 +1,39 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary Files
+temp/
+tmp/
+
+# Streamlit Cache
+.streamlit/secrets.toml
+
+# Keep report if required by assignment
+# outputs/final_risk_report.csv
+
+# Ignore all other generated outputs
+outputs/*.csv
+!outputs/final_risk_report.csv
